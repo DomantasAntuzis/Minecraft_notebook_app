@@ -24,7 +24,6 @@ wheels/
 *.manifest
 build/
 dist/
-MinecraftNotepad.spec
 warn-*.txt
 xref-*.html
 

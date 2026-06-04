@@ -38,11 +38,14 @@ fi
 
 # Build with PyInstaller
 echo "📦 Building executable..."
-# On Linux, --add-data needs format: --add-data=SOURCE:DEST (no spaces)
+# Explicitly add each asset file for Windows compatibility
 pyinstaller --clean --noconfirm --onefile \
     --name "MinecraftNotepad" \
     --windowed \
-    --add-data=assets:assets \
+    --add-data=assets/book.png:assets/book.png \
+    --add-data=assets/MinecraftRegular-Bmg3.otf:assets/MinecraftRegular-Bmg3.otf \
+    --add-data=assets/backward-arrow.png:assets/backward-arrow.png \
+    --add-data=assets/forward-arrow.png:assets/forward-arrow.png \
     main.py
 
 echo "✅ Build complete!"
